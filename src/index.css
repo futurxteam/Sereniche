@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap');
+
+/* ── Base Resets ────────────────────────────────── */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9f6fc;
+    color: #47325b;
+    overflow-x: hidden;
+}
+
+/* ── Custom Scrollbar ───────────────────────────── */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f9f6fc;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #b69bd2;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #9b7bbf;
+}
+
+/* ── Utility Classes ────────────────────────────── */
+.font-display {
+    font-family: 'Playfair Display', serif;
+}
+
+.text-balance {
+    text-wrap: balance;
+}
+
+/* ── Selection ──────────────────────────────────── */
+::selection {
+    background-color: #cfbce3;
+    color: #1a1a1a;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display', serif;
+}
